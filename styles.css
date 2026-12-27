@@ -6,8 +6,8 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 /* Original Engineering235 logo, displayed without modifying its source image. */
-.brand{position:relative;display:inline-block;width:210px;height:82px;flex:0 0 210px;overflow:hidden;vertical-align:middle}
+.brand{position:relative;display:inline-block;width:160px;height:68px;flex:0 0 160px;overflow:hidden;vertical-align:middle}
 .brand img{display:block;position:absolute;top:50%;left:-15%;width:130%;height:auto;max-width:none;transform:translateY(-50%);mix-blend-mode:multiply}
 .footer-brand img{filter:invert(1);mix-blend-mode:screen}
-@media(max-width:1050px){.brand{width:185px;height:74px;flex-basis:185px}}
-@media(max-width:780px){.brand{width:162px;height:65px;flex-basis:162px}}
+@media(max-width:1050px){.brand{width:150px;height:64px;flex-basis:150px}}
+@media(max-width:780px){.brand{width:135px;height:58px;flex-basis:135px}}
